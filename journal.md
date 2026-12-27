@@ -4,3 +4,16 @@
 
 
 - Firstly idk anything how these thibngs works, anything about it, like joints power and tourqe etc, and my idea is to build the one that can mimic my hand movement, 
+- now before i start i need to so much research, soooooooooooo much, cuzz there so many things i have to understand then we will actually know what are we building, and this can take tuff amount of hours, like 20-30 cuzz there are soo many topics to learn and i cant just start building without understanding, cuzz this not gonna be simple thing this arm will demonstrate soo many things that i much know about, below is the list what things i resaerch about.
+
+01. Human anatomy and biomechanics
+02. Mechanical engineering
+03. CAD and manufacturing
+04. Actuation and motor engineering
+05. Electronics and PCB engineering
+06. Sensors and human-machine interfaces
+07. Control systems and mathematics
+08. Embedded software and robotics
+09. Simulation and verification
+
+this is now all of it, every of it have its sub topics, so......... 
