@@ -28,3 +28,6 @@ i was litle wrong this looks simple but not easy at alll i have see its joints a
 
 <img width="1383" height="742" alt="image" src="https://github.com/user-attachments/assets/70ba3c3e-7c97-4ad1-8ffa-406fe874acf6" />
 this is what i understand about Hand skeletal anatomy
+
+
+it is feeling like i am learning bio, lol
