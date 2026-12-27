@@ -21,3 +21,10 @@ this is now all of it, every of it have its sub topics, so.........
 <img width="745" height="717" alt="image" src="https://github.com/user-attachments/assets/89d14dfc-62cb-4ae9-8c42-c1191351cc96" />
 
 i analysed this design this one isnt that hard how it looks, it is useing motors for evert dof, and this make he hand heavy but easy to make, i wont gonna make this one instead i will make something more convinent.
+
+i was litle wrong this looks simple but not easy at alll i have see its joints and they have hours of CAD works on them.
+
+
+
+<img width="1383" height="742" alt="image" src="https://github.com/user-attachments/assets/70ba3c3e-7c97-4ad1-8ffa-406fe874acf6" />
+this is what i understand about Hand skeletal anatomy
