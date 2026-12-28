@@ -38,4 +38,7 @@ i will be following this, structure for learning, i am not gonna goo to deep cuz
 <img width="1023" height="528" alt="image" src="https://github.com/user-attachments/assets/a769ab41-40dd-462a-a38f-d536330ea985" />
 
 
-ah i have seen a guide for a basic one it is simple and i can build it rn, but i wont cuzzz i am planing much bigger thing/
+ah i have seen a guide for a basic one it is simple and i can build it rn, but i wont cuzzz i am planing much bigger thing.
+
+just rn i saw and hand and that was soo good, it almost worked like real hanf, but the only thing it didnt had was all 21 DOF, which is not good cuzz w want all of them
+
