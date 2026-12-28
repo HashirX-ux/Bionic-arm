@@ -42,3 +42,7 @@ ah i have seen a guide for a basic one it is simple and i can build it rn, but i
 
 just rn i saw and hand and that was soo good, it almost worked like real hanf, but the only thing it didnt had was all 21 DOF, which is not good cuzz w want all of them
 
+just found something soo coool. this new x1
+<img width="1535" height="712" alt="image" src="https://github.com/user-attachments/assets/6c0bc6b3-c646-4c6e-9304-43f934e8057e" />
+
+
