@@ -31,3 +31,11 @@ this is what i understand about Hand skeletal anatomy
 
 
 it is feeling like i am learning bio, lol
+
+
+i will be following this, structure for learning, i am not gonna goo to deep cuzz we are not making some medical prosthtic arm. but still i will do asmuch as needed.
+
+<img width="1023" height="528" alt="image" src="https://github.com/user-attachments/assets/a769ab41-40dd-462a-a38f-d536330ea985" />
+
+
+ah i have seen a guide for a basic one it is simple and i can build it rn, but i wont cuzzz i am planing much bigger thing/
