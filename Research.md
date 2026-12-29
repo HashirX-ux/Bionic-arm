@@ -22,6 +22,6 @@ here is the main diff between both
 <img width="1002" height="756" alt="image" src="https://github.com/user-attachments/assets/9b078cdf-8503-47f0-bbc3-175822f5d72e" />
 
 
-I was researching a little bit more, and I found an article where they have built a bionic arm with only 5 motors. It gives, in total, 18 DOF joints, like 18 degrees of freedom, and that is crazy with only 8 motors. Their weight is less than 300 g, which is absolutely crazy. Also, the power consumption will be very low.
+I was researching a little bit more, and I found an article where they have built a bionic arm with only 5 motors. It gives, in total, 18 DOF joints, like 18 degrees of freedom, and that is crazy with only 5 motors. Their weight is less than 300 g, which is absolutely crazy. Also, the power consumption will be very low.
 
 When I researched about it more, about how 5 motors are giving this much and whether this will even be precise, I got to know that yes, it will be precise (because we mostly don't even use all our finger joints in daily work). PIP and DIP moves at the same time. They rarely move separately, and we almost don't even need them to move separately in our daily life. 
