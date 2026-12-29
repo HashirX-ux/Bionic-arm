@@ -30,3 +30,9 @@ When I researched about it more, about how 5 motors are giving this much and whe
 According to my research, people have already built really cool things. Even when they are alone, they have built, and I can build it too.
 
 The problem is I don't have extra budget to bring parts, buy parts, and try them again and again, and if it fails, buy new parts. I have to build it one time, and it should work. That's the problem, and it's not even a problem. It's a challenge, and I can take it, I think. 
+
+
+--------------------------------------------------------------------------
+Here below is the research paper that tells how the human body works. It explains the basic anatomy for the human hand and how it is controlled by our brain, and how, in the past 50 years, universities and people have tried to copy that. That was the key advancement for what we are doing in this era. This article explains all the things very well. 
+
+https://iopscience.iop.org/article/10.1088/1748-3190/ad262c?utm_source=chatgpt.com
