@@ -46,3 +46,4 @@ just found something soo coool. this new x1
 <img width="1535" height="712" alt="image" src="https://github.com/user-attachments/assets/6c0bc6b3-c646-4c6e-9304-43f934e8057e" />
 
 
+I just read an article where they use only 5 motors, and only 5 motors are giving more than 18 DOF joints. That is crazy. 
