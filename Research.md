@@ -25,3 +25,8 @@ here is the main diff between both
 I was researching a little bit more, and I found an article where they have built a bionic arm with only 5 motors. It gives, in total, 18 DOF joints, like 18 degrees of freedom, and that is crazy with only 5 motors. Their weight is less than 300 g, which is absolutely crazy. Also, the power consumption will be very low.
 
 When I researched about it more, about how 5 motors are giving this much and whether this will even be precise, I got to know that yes, it will be precise (because we mostly don't even use all our finger joints in daily work). PIP and DIP moves at the same time. They rarely move separately, and we almost don't even need them to move separately in our daily life. 
+
+
+According to my research, people have already built really cool things. Even when they are alone, they have built, and I can build it too.
+
+The problem is I don't have extra budget to bring parts, buy parts, and try them again and again, and if it fails, buy new parts. I have to build it one time, and it should work. That's the problem, and it's not even a problem. It's a challenge, and I can take it, I think. 
