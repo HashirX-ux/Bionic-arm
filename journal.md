@@ -47,3 +47,20 @@ just found something soo coool. this new x1
 
 
 I just read an article where they use only 5 motors, and only 5 motors are giving more than 18 DOF joints. That is crazy. 
+
+I have just researched more about the arms and things are getting staged in my mind but still there are some imperfections that I need to perfect.
+I have a list of questions that I need to be answered and I have already answered three of them:
+- Hand anatomy
+- What I'm going to use
+- Will it be a prosthetic hand?
+- External loading
+I will be going with an external robotic hand. For the DOFs there will be approx. 18 to 20 but the correct number is going to be decided later. I will be going with remote tandems.
+There are a few more things that are very important:
+- Thumb rest
+- Actuation
+- Position feedback
+But first I need to enhance my Fusion 360 skills to be able to CAD properly.
+
+
+so now i am going to trough with some fuion 360 complex design to  get better.
+
